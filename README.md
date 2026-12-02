@@ -1,6 +1,6 @@
 ### hey I'm Ben
 
-Just keep swimming 🐡
+My interests span machine learning, compilers, cloud infrastructure, and networking.
 
 I need a job please hire me 🤓
 
