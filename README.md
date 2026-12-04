@@ -1,6 +1,6 @@
 ### hey I'm Ben
 
-My interests span machine learning, compilers, cloud infrastructure, and networking.
+My interests span machine learning, compilers, distributed systems, and networking.
 
 I need a job please hire me 🤓
 
